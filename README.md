@@ -10,4 +10,4 @@ Product manager. I work on cloud and AI platforms, and I build small tools on th
 
 **How I build:** start with the problem and who it is for, write the spec, let the agent do the typing, and keep a record of what was decided and what was cut. Each README says what the thing does before it says how.
 
-Find me on [LinkedIn](https://www.linkedin.com/in/ravikumarsingh19/).
+Find me on [LinkedIn](https://www.linkedin.com/in/raviksng/).
