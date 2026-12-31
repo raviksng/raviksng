@@ -11,7 +11,7 @@ On my own time I build tools and micro-apps with coding agents for problems that
 - **Customer.** Product managers who do their daily work with AI coding agents. I am its first user.
 - **Problem.** The same jobs keep coming back: answering customers' questions, turning interview notes into themes, pulling numbers that used to need SQL, and writing first-call decks for field teams. An agent can do each one, until a new model quietly makes one of them worse.
 - **Insight.** A workflow on a model is like code on a library. An upgrade can break it without warning, so each workflow needs its own tests.
-- **What I built.** One workflow for each job. The set works with Claude Code, Codex or any open agent harness, and it improves as I use it. On a new model I rerun each workflow's tests and retune only the ones that dropped.
+- **What I built.** One workflow for each job. The set works with Claude Code, Codex or any open agent harness, and it improves as I use it. Each workflow has its own tests: sample requests, each with what a correct answer must contain. When a new AI model comes out, the tests show me which workflows got worse, and I fix those.
 
 Code: not public yet.
 
