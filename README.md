@@ -17,25 +17,25 @@ Code: not public yet.
 
 ---
 
-#### 2. Twin · persistent memory for coding agents
+#### 2. [Twin](https://github.com/raviksng/twin) · persistent memory for coding agents
 
 - **Customer.** Anyone who runs coding agents on several projects at once. I am its first user.
 - **Problem.** A coding agent forgets everything when a chat ends, so each new chat starts with you explaining the project again. I had stopped restarting my laptop, because my open chats held context that existed nowhere else.
 - **Insight.** A new chat does not need the project's history. It needs where things stand today, on one short page that a person can correct.
 - **What I built.** After each chat, Twin writes a dated note and folds it into one current-state page per project. Every new chat starts with that page and my corrections, capped at 6,000 characters, which is under 1% of a 200,000-token context window. Notes that disagree wait on a "to settle" list for me. Twin holds 21 project records today and works with Claude Code.
 
-Code: not public yet.
+[Repository](https://github.com/raviksng/twin)
 
 ---
 
-#### 3. Jharokha · photo curation for any screen you own
+#### 3. [Jharokha](https://github.com/raviksng/jharokha) · photo curation for any screen you own
 
 - **Customer.** Any household with more photos than anyone will ever sort. Ours has tens of thousands, across phones and photo services.
 - **Problem.** We take thousands of photos on a trip and never look at most of them again.
 - **Insight.** Photos get seen when they turn up on screens you already look at, with no app to open. Guests look at some of those screens too. So curation is two jobs: choosing the good photos, and keeping private ones off shared screens.
 - **What I built.** Ask for "12 photos of me and my wife" and get a short album from your own library. Each photo gets a room: Living Room, Bedroom, Both or None. Software can only make a photo more private, and a photo reaches the living room only after an owner marks it safe for guests. Search and face matching run on the household's own Mac.
 
-Code: not public yet.
+[Repository](https://github.com/raviksng/jharokha)
 
 ---
 
@@ -50,14 +50,14 @@ Code: not public yet.
 
 ---
 
-#### 5. Beam · a voice remote for the Apple TV, on the phone you never lose
+#### 5. [Beam](https://github.com/raviksng/beam) · a voice remote for the Apple TV, on the phone you never lose
 
 - **Customer.** Anyone with an Apple TV who is tired of hunting for the remote. My wife and I are its first users.
 - **Problem.** We kept losing the remote, reaching a show took about seven clicks, and asking Siri annoyed us more than it helped.
 - **Insight.** The phone is never lost, and it already knows whose hand it is in. A remote on the phone can skip the two slowest steps: finding the remote and choosing a profile.
 - **What I built.** Say "Dune in Netflix" and Beam wakes the Apple TV, opens the app and types the search. "My profile" picks the right person on each phone. It is a native iPhone app that talks to the Apple TV over home Wi-Fi, built on the open-source [itsytv-core](https://github.com/nickustinov/itsytv-core) package.
 
-Code: not public yet.
+[Repository](https://github.com/raviksng/beam)
 
 ---
 
