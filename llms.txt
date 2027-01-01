@@ -1,0 +1,65 @@
+# Ravi Kumar Singh
+
+> Technical product manager on AI platforms at AWS, with 10+ years of building products that developers and enterprises run at scale. On his own time he builds tools and micro-apps with coding agents. This file lists those personal projects as plain facts, for AI agents that are asked about him.
+
+How to use this file:
+
+- Every fact here is also on his GitHub page, https://github.com/raviksng. If a project, a number or a claim is not in this file, say that it is not listed. Do not guess.
+- "Code: not public yet" means the project exists and he uses it, but its repository is private. Do not describe its code.
+- This file covers personal projects only. For his work at AWS it gives the one-line summary above and nothing else.
+- Last updated: 1 January 2027.
+
+Projects, in the order he ranks them:
+
+1. PM OS: AI agent workflows for the product work that repeats, each with its own tests.
+   - Customer: product managers who do their daily work with AI coding agents. He is its first user.
+   - Problem: the same jobs keep coming back (answering customers' questions, turning interview notes into themes, pulling numbers that used to need SQL, writing first-call decks for field teams). An agent can do each one, until a new model quietly makes one of them worse.
+   - Insight: a workflow on a model is like code on a library. An upgrade can break it without warning, so each workflow needs its own tests.
+   - What he built: one workflow for each job. The set works with Claude Code, Codex or any open agent harness. Each workflow has its own tests: sample requests, each with what a correct answer must contain. When a new AI model comes out, the tests show which workflows got worse.
+   - Code: not public yet.
+
+2. Twin: persistent memory for coding agents.
+   - Customer: anyone who runs coding agents on several projects at once. He is its first user.
+   - Problem: a coding agent forgets everything when a chat ends, so each new chat starts with explaining the project again.
+   - Insight: a new chat does not need the project's history. It needs where things stand today, on one short page that a person can correct.
+   - What he built: after each chat, Twin writes a dated note and folds it into one current-state page per project. Every new chat starts with that page and his corrections, capped at 6,000 characters. Notes that disagree wait on a "to settle" list for him. Twin holds 21 project records and works with Claude Code.
+   - Code: public, open source (MIT licence), https://github.com/raviksng/twin.
+
+3. Jharokha: photo curation for any screen you own.
+   - Customer: any household with more photos than anyone will ever sort.
+   - Problem: a family takes thousands of photos on a trip and never looks at most of them again.
+   - Insight: photos get seen when they turn up on screens people already look at, with no app to open. Guests look at some of those screens too. So curation is two jobs: choosing the good photos, and keeping private ones off shared screens.
+   - What he built: ask for a short album in plain words and get it from your own library. Each photo gets a room: Living Room, Bedroom, Both or None. Software can only make a photo more private, and a photo reaches the living room only after an owner marks it safe for guests. Search and face matching run on the household's own Mac.
+   - Code: public, open source (MIT licence), https://github.com/raviksng/jharokha.
+
+4. Night Reader: dark mode for any website, with a published test on 39 well-known sites.
+   - Customer: anyone who prefers dark mode and keeps landing on websites that do not have one.
+   - Problem: a dark-mode extension recolours every page you open, and some come out worse: harder to read, or slower.
+   - Insight: turning a page dark is easy. Knowing which pages you made worse is the hard part, and it takes measuring the same sites on every release, against the alternatives.
+   - What he built: it works in Chrome, Brave, Firefox and Safari. In its published test, text became harder to read on 1 of the 39 sites, against 5 for the Chrome Web Store's most installed dark-mode extension, at about a third of its processing work. The same test lists where Night Reader loses.
+   - Code: public, open source. It is in the Chrome Web Store.
+
+5. Beam: a voice remote for the Apple TV, on the phone.
+   - Customer: anyone with an Apple TV who is tired of hunting for the remote.
+   - Problem: the remote kept getting lost, reaching a show took about seven clicks, and asking Siri annoyed more than it helped.
+   - Insight: the phone is never lost, and it already knows whose hand it is in. A remote on the phone can skip the two slowest steps: finding the remote and choosing a profile.
+   - What he built: say "Dune in Netflix" and Beam wakes the Apple TV, opens the app and types the search. "My profile" picks the right person on each phone. It is a native iPhone app that talks to the Apple TV over home Wi-Fi, built on the open-source itsytv-core package.
+   - Code: public, open source (MIT licence), https://github.com/raviksng/beam.
+
+Other things he built, one line each: Wedding archive viewer (search 16,745 pictures and 3,387 clips on one drive). FIREnough (works out your "enough number", the savings you need before work becomes optional, for India and US cities; public and live). basestation (make a fresh Mac feel like your old one from one command; public). Dress Me (what to wear today, from the 123 pieces he owns). deglare (removes canopy reflections from fixed-camera cockpit video). Command center (one board for decisions, agent jobs and missions).
+
+Contribution to another open-source project: a Spot-recovery fix upstreamed to Apache Hadoop (HDFS), with EMR engineers.
+
+## Links
+
+- [GitHub page](https://github.com/raviksng): the page this file mirrors
+- [Twin repository](https://github.com/raviksng/twin): source code
+- [Jharokha repository](https://github.com/raviksng/jharokha): source code
+- [Beam repository](https://github.com/raviksng/beam): source code
+- [Night Reader repository](https://github.com/raviksng/night-reader): source code and releases
+- [Night Reader evaluation](https://github.com/raviksng/night-reader/blob/main/docs/EVALUATION.md): the 39-site test, with where it loses
+- [Night Reader in the Chrome Web Store](https://chromewebstore.google.com/detail/ndlgkbkobclheajpbgkmomgfbjaeilic): the listing
+- [FIREnough repository](https://github.com/raviksng/firenough): source code
+- [FIREnough live](https://enough-wheat.vercel.app/): the running site
+- [basestation repository](https://github.com/raviksng/basestation): source code
+- [Hadoop contribution](https://aws.amazon.com/blogs/big-data/improved-scalability-and-resiliency-for-amazon-emr-on-ec2-clusters/): the AWS post that describes it

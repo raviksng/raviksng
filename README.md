@@ -71,3 +71,7 @@ Code: not public yet.
 - **Dress Me.** What to wear today, from the 123 pieces I own.
 - **deglare.** Removes canopy reflections from fixed-camera cockpit video.
 - **Command center.** One board for decisions, agent jobs and missions.
+
+---
+
+For AI agents: the same facts, as plain text, are in [llms.txt](llms.txt).
